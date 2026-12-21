@@ -239,3 +239,32 @@ dialog::backdrop { background: #061c14f5; }
   :root { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+.policy {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(62%, 68ch);
+  align-items: start;
+  column-gap: 6%;
+  padding-block: clamp(42px, 6vw, 84px);
+}
+.policy-index { position: sticky; top: 32px; }
+.policy h1 { width: auto; font-size: clamp(2.55rem, 4.2vw, 3.75rem); line-height: 1.1; letter-spacing: -.04em; font-weight: 1000; }
+.policy-index p { margin-top: 10px; color: #695438; font-size: 1rem; font-weight: 750; }
+.policy-index nav { display: flex; flex-direction: column; align-items: start; margin-top: 24px; }
+.policy-index a { display: flex; align-items: center; min-height: 44px; font-size: 1.08rem; font-weight: 850; }
+.policy-text { overflow-wrap: anywhere; }
+.policy-text p { font-size: 1.1rem; line-height: 1.65; }
+.policy-text .policy-lead { font-size: clamp(1.34rem, 2vw, 1.7rem); line-height: 1.35; letter-spacing: -.02em; font-weight: 850; text-wrap: balance; }
+.policy-text section { border-top: 1px solid var(--line); margin-top: 36px; padding-top: 32px; }
+.policy-text h2 { font-size: clamp(1.6rem, 2.5vw, 2rem); line-height: 1.2; }
+.policy-text p + p, .policy-text h2 + p { margin-top: 14px; }
+.policy a { text-decoration: underline; color: var(--leaf); font-weight: 850; }
+.policy a:hover { text-decoration-thickness: 2px; color: var(--deep); }
+@media (max-height: 510px) { .policy-index { position: static; } }
+@media (max-width: 980px) {
+  .policy { display: block; max-width: 68ch; }
+  .policy-index { position: static; margin-bottom: 26px; }
+  .policy-index nav { flex-flow: row wrap; gap: 0 1.25rem; margin-top: 16px; }
+  .policy-index a { font-size: 1rem; }
+  .policy-text p { font-size: 1.06rem; }
+}
