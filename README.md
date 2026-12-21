@@ -3,12 +3,19 @@
 Published at https://mightyjuke.github.io/ through GitHub Pages, from `main` at the repository root. No build dependencies. Stairs Rush Reloaded uses a small progressively enhanced realm selector; all content is available without JavaScript.
 
 - Homepage: https://mightyjuke.github.io/
+- [Bistro Empire showcase](https://mightyjuke.github.io/bistro-empire/) and [player support](https://mightyjuke.github.io/bistro-empire/#support)
 - Compute Tycoon: https://mightyjuke.github.io/data-center-typhoon-public/ (published by its own repository)
 - Squadstorm: https://mightyjuke.github.io/squadstorm/
 - Stairs Rush Reloaded: https://mightyjuke.github.io/stairrushreloaded/
 - Stairs Rush Reloaded privacy policy: https://mightyjuke.github.io/stairrushreloaded/privacy.html
 - Squadstorm privacy policy: https://mightyjuke.github.io/squadstorm/privacy.html
 - AdMob seller record: https://mightyjuke.github.io/app-ads.txt
+
+## Bistro Empire
+
+The showcase uses gameplay from **Bistro Empire 1.0.2 (32)**. Godot 4.8 on macOS rendered the game data from the signed iOS archive, verified byte for byte against the IPA. The phone screens show the actual game UI at 780 × 1560. The silent 14-second service video is a 720 × 1440 capture at 30 fps. The district images come from the same build’s in-game street views at the grand opening stage. The app icon, title and Chef Lou portrait come from the matching game artwork. The site serves Nunito locally with its SIL Open Font License.
+
+Use the support fragment for the store support URL. Keep the game’s release status and support answers current, and add the public download link when available. The image and video links work without JavaScript. JavaScript adds in-page viewing and district switching. Preview at `/bistro-empire/` using the local server below.
 
 ## Squadstorm
 
