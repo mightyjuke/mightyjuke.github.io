@@ -18,7 +18,7 @@ The showcase uses gameplay from **Bistro Empire 1.0.2 (32)**. Godot 4.8 on macOS
 
 Use the support fragment for the store support URL. Keep the game’s release status and support answers current, and add the public download link when available. The image and video links work without JavaScript. JavaScript adds in-page viewing and district switching. Preview at `/bistro-empire/` using the local server below.
 
-The privacy policy covers the iPhone and iPad release of **1.0.2 (34)**, TestFlight builds and this site. Build 34 requests non-personalized rewarded ads through the production AdMob unit, including in TestFlight. Builds 32 and 33 used test ads. Settings links to the policy starting with build 33. The privacy choices URL points to the policy’s `#contact` section. Check the signed build’s privacy manifests, StoreKit integration, ad and consent settings, and local storage behavior when updating the policy.
+The privacy policy covers **1.0.2** for iPhone and iPad, including TestFlight builds 32–35, and this site. Build 35 refreshes Google UMP consent at launch. Production rewarded ad requests allow personalization only with Apple tracking permission and subject to regional consent and opt-outs. Build 34 always requests non-personalized live ads. Builds 32 and 33 used test ads. Settings links to the policy starting with build 33. The privacy choices URL points to the policy’s `#contact` section. Check the signed build’s privacy manifests, StoreKit integration, ad and consent settings, and local storage behavior when updating the policy.
 
 ## Squadstorm
 
