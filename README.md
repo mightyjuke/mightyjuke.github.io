@@ -25,6 +25,8 @@ The privacy policy covers **1.0.2** for iPhone and iPad, including TestFlight bu
 
 The product and support page previews **Pointless Dots 2.0.0** for iPhone and iPad. Once the release is available, verify the App Store link for Apple ID `1435821576` and update the availability text in the hero, support answer and metadata.
 
+The [privacy policy](https://mightyjuke.github.io/pointless-dots/privacy/#ads) distinguishes builds 1–3, which requested non-personalized ads without an Apple tracking prompt, from build 4 onward. Personalized AdMob ads require Apple tracking authorization and any required regional consent. Check the FAQ and policy against the shipping build and Google UMP settings whenever those choices change.
+
 The interactive phone preview works with CSS. The screenshots are resized WebP copies of in-game renders from the game's `store/2.0.0` gallery. The phone uses the Pop, 2018 and personal best frames from the 1206 × 2622 set. The iPad shows Pop at 2064 × 2752 before resizing. The game icon, six dot textures and locally served Lilita One and Nunito fonts come from the game assets. Both fonts include their SIL Open Font Licenses. Preview the page at `/pointless-dots/` using the server below.
 
 ## Squadstorm
