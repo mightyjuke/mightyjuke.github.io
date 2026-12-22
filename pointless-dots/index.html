@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pointless Dots – Timed Tapping Game for iPhone and iPad</title>
+  <meta name="description" content="Preview Pointless Dots 2.0.0 for iPhone and iPad. Pop moving dots in 30 seconds, play offline and compare scores on Game Center. Find game support and help with ads.">
+  <meta name="theme-color" content="#140d32">
+  <link rel="canonical" href="https://mightyjuke.github.io/pointless-dots/">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <meta property="og:title" content="Pointless Dots for iPhone and iPad">
+  <meta property="og:description" content="Can you pop 60 dots in 30 seconds? Preview version 2.0.0 and get player support.">
+  <meta property="og:url" content="https://mightyjuke.github.io/pointless-dots/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://mightyjuke.github.io/pointless-dots/assets/icon.png">
+  <meta property="og:image:alt" content="The Pointless Dots app icon, a red dot popping under a fingertip">
+  <meta name="twitter:card" content="summary">
+  <link rel="preload" href="assets/LilitaOne.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/Nunito.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MobileApplication",
+      "name": "Pointless Dots",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "iOS, iPadOS",
+      "softwareVersion": "2.0.0",
+      "description": "A preview of the 30-second dot tapping game for iPhone and iPad.",
+      "url": "https://mightyjuke.github.io/pointless-dots/",
+      "image": "https://mightyjuke.github.io/pointless-dots/assets/icon.png",
+      "screenshot": [
+        "https://mightyjuke.github.io/pointless-dots/assets/iphone.webp",
+        "https://mightyjuke.github.io/pointless-dots/assets/ipad.webp"
+      ],
+      "author": { "@type": "Person", "name": "Kevin Mok" }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#support">Skip to player support</a>
+  <header id="top" class="wrap">
+    <a class="brand" href="#top" aria-label="Pointless Dots home">
+      <img src="assets/icon.png" width="46" height="46" alt="">
+      <span>Pointless Dots</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#how">How to play</a>
+      <a href="#support">Support</a>
+      <a href="/pointless-dots/privacy/">Privacy</a>
+    </nav>
+  </header>
+  <main>
+    <section class="sky" aria-labelledby="title">
+      <div class="hero wrap">
+        <div class="intro">
+          <h1 id="title" aria-label="Pointless Dots">
+            <span class="name"><i>P</i><i>O</i><i>I</i><i>N</i><i>T</i><i>L</i><i>E</i><i>S</i><i>S</i></span>
+            <span class="dots"><i>D</i><i>O</i><i>T</i><i>S</i></span>
+          </h1>
+          <p class="hook">Can you pop <strong>60 dots</strong> in 30 seconds?</p>
+          <p class="availability">Version 2.0.0 is in testing for iPhone and iPad.</p>
+          <a class="button" href="#how">How to play <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+        </div>
+        <div class="preview" role="group" aria-label="iPhone screenshots">
+          <input type="radio" name="view" id="pop" checked>
+          <input type="radio" name="view" id="retro">
+          <input type="radio" name="view" id="best">
+          <div class="phone device">
+            <a class="pop" href="assets/iphone.webp">
+              <img src="assets/iphone.webp" width="720" height="1566" fetchpriority="high" alt="Pop style on iPhone with two dots bursting, 28 points and 18 seconds left">
+            </a>
+            <a class="retro" href="assets/retro.webp">
+              <img src="assets/retro.webp" width="720" height="1566" alt="The flat dots of 2018 with a red timer and two seconds left">
+            </a>
+            <a class="best" href="assets/best.webp">
+              <img src="assets/best.webp" width="720" height="1566" alt="A new personal best of 65 points on the results screen">
+            </a>
+          </div>
+          <div class="switch">
+            <label for="pop">Pop</label>
+            <label for="retro">2018</label>
+            <label for="best">New best</label>
+          </div>
+        </div>
+        <div class="orbs" aria-hidden="true">
+          <img class="red" src="assets/orb0.webp" alt="">
+          <img class="yellow" src="assets/orb1.webp" alt="">
+          <img class="green" src="assets/orb2.webp" alt="">
+          <img class="blue" src="assets/orb3.webp" alt="">
+          <img class="purple" src="assets/orb4.webp" alt="">
+          <img class="pink" src="assets/orb5.webp" alt="">
+        </div>
+      </div>
+    </section>
+    <section class="how wrap" id="how" aria-labelledby="rules">
+      <div class="instructions">
+        <h2 id="rules">How to play</h2>
+        <ol>
+          <li>
+            <h3>Tap any dot</h3>
+            <p>Ten dots bounce around the screen. Pop one for a point and another takes its place. Any color counts.</p>
+          </li>
+          <li>
+            <h3>Watch the ring</h3>
+            <p>You have 30 seconds. Try two fingers as the dots speed up. When the ring turns red, you have five seconds left.</p>
+          </li>
+          <li>
+            <h3>Beat your best</h3>
+            <p>Tap <b>Again</b> for another round. Open <b>Scores</b> to see your last five rounds or compare scores on Game Center.</p>
+          </li>
+        </ol>
+      </div>
+      <a class="tablet device" href="assets/ipad.webp">
+        <img src="assets/ipad.webp" alt="Pointless Dots on iPad with more room for the dots to bounce around the timer" width="1044" height="1392" loading="lazy">
+      </a>
+    </section>
+    <div class="help">
+      <section class="support wrap" id="support" aria-labelledby="help">
+        <div>
+          <h2 id="help">Player support</h2>
+          <p>Need help with Pointless Dots? Email Kevin with your device model, iOS or iPadOS version and a short description of what happened.</p>
+          <a class="contact" href="mailto:kevinmokex@gmail.com?subject=Pointless%20Dots%20support">kevinmokex@gmail.com</a>
+          <a class="jump" href="#report-ad">Report an ad <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+        </div>
+        <div class="answers">
+          <details>
+            <summary>Where can I download the game?</summary>
+            <p>Pointless Dots is temporarily unavailable on the App Store. Version 2.0.0 is in testing for iPhone and iPad.</p>
+          </details>
+          <details>
+            <summary>Can I play offline?</summary>
+            <p>Yes. Your best score and last five rounds are saved on this device. To use the online leaderboard, connect to the internet and open <b>Scores → Game Center</b>. Sign in when prompted.</p>
+          </details>
+          <details>
+            <summary>How do I restore ad removal?</summary>
+            <p>Use the Apple Account that bought <b>Disable Advertisements</b>. Connect to the internet, open <b>No ads</b> on the home screen and tap <b>Restore purchase</b>. If the button already says <b>Ad-free</b>, the purchase is active.</p>
+            <p>If the game cannot find your purchase, email Kevin before buying again. Never send your password or payment details.</p>
+          </details>
+          <details>
+            <summary>Can I switch back to the 2018 look?</summary>
+            <p>Open <b>Styles</b> and choose <b>2018</b> for flat dots or <b>Pop</b> for glossy ones. The optional <b>Aurora</b> style comes with ad removal. You can also unlock it by watching a rewarded video when available.</p>
+          </details>
+          <details>
+            <summary>Can I turn down the effects?</summary>
+            <p>Tap the gear on the home screen. Turn off <b>Sound</b> or <b>Haptics</b>, or switch on <b>Reduce motion</b> to quiet the background and pop effects. The dots still move during play.</p>
+          </details>
+          <details>
+            <summary>How do I manage ad privacy?</summary>
+            <p>Open the gear menu and tap <b>Ad privacy</b> if it appears in your region. Learn more in the <a href="/pointless-dots/privacy/">privacy policy</a>.</p>
+          </details>
+        </div>
+      </section>
+      <section id="report-ad" class="report wrap" aria-labelledby="report">
+        <div>
+          <h2 id="report">Report an ad</h2>
+          <p>Tell Kevin what the ad showed, when it appeared and where you saw it in the game. If it’s safe to do so, include a screenshot with personal details hidden. You don’t need to tap the ad.</p>
+        </div>
+        <a class="button" href="mailto:kevinmokex@gmail.com?subject=Pointless%20Dots%20ad%20report&amp;body=Ad%20description%3A%20%0AWhere%20it%20appeared%3A%20%0ADate%2C%20time%20and%20time%20zone%3A%20%0ADevice%20model%3A%20">Email ad report <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap">
+    <a href="/">© Kevin Mok</a>
+    <a href="/pointless-dots/privacy/">Privacy policy</a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>

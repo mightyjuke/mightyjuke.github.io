@@ -6,6 +6,7 @@ Published at https://mightyjuke.github.io/ through GitHub Pages, from `main` at 
 - [Bistro Empire showcase](https://mightyjuke.github.io/bistro-empire/) and [player support](https://mightyjuke.github.io/bistro-empire/#support)
 - [Bistro Empire privacy policy](https://mightyjuke.github.io/bistro-empire/privacy.html)
 - Compute Tycoon: https://mightyjuke.github.io/data-center-typhoon-public/ (published by its own repository)
+- [Pointless Dots showcase](https://mightyjuke.github.io/pointless-dots/), [support](https://mightyjuke.github.io/pointless-dots/#support), [ad reports](https://mightyjuke.github.io/pointless-dots/#report-ad) and [privacy](https://mightyjuke.github.io/pointless-dots/privacy/)
 - Squadstorm: https://mightyjuke.github.io/squadstorm/
 - Stairs Rush Reloaded: https://mightyjuke.github.io/stairrushreloaded/
 - Stairs Rush Reloaded privacy policy: https://mightyjuke.github.io/stairrushreloaded/privacy.html
@@ -19,6 +20,12 @@ The showcase uses gameplay from **Bistro Empire 1.0.2 (32)**. Godot 4.8 on macOS
 Use the support fragment for the store support URL. Keep the game’s release status and support answers current, and add the public download link when available. The image and video links work without JavaScript. JavaScript adds in-page viewing and district switching. Preview at `/bistro-empire/` using the local server below.
 
 The privacy policy covers **1.0.2** for iPhone and iPad, including TestFlight builds 32–35, and this site. Build 35 refreshes Google UMP consent at launch. Production rewarded ad requests allow personalization only with Apple tracking permission and subject to regional consent and opt-outs. Build 34 always requests non-personalized live ads. Builds 32 and 33 used test ads. Settings links to the policy starting with build 33. The privacy choices URL points to the policy’s `#contact` section. Check the signed build’s privacy manifests, StoreKit integration, ad and consent settings, and local storage behavior when updating the policy.
+
+## Pointless Dots
+
+The product and support page previews **Pointless Dots 2.0.0** for iPhone and iPad. Once the release is available, verify the App Store link for Apple ID `1435821576` and update the availability text in the hero, support answer and metadata.
+
+The interactive phone preview works with CSS. The screenshots are resized WebP copies of in-game renders from the game's `store/2.0.0` gallery. The phone uses the Pop, 2018 and personal best frames from the 1206 × 2622 set. The iPad shows Pop at 2064 × 2752 before resizing. The game icon, six dot textures and locally served Lilita One and Nunito fonts come from the game assets. Both fonts include their SIL Open Font Licenses. Preview the page at `/pointless-dots/` using the server below.
 
 ## Squadstorm
 
